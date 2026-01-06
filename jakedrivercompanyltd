@@ -1,0 +1,27 @@
+# Security Policy
+
+If you discover a security vulnerability in this project, thank you ��� we want to fix it.
+
+Contact
+- Primary: jakedrivercompanyltd@gmail.com
+- PGP (optional): [add PGP key fingerprint or link here]
+- Expected response time: 48 hours to acknowledge, 7 days for a triage/update depending on severity.
+
+What to include
+- Affected component and version
+- Steps to reproduce, minimal test case if possible
+- Impact assessment (if known)
+- Contact details for follow-up
+
+Responsible disclosure
+- Please do not publish details of the vulnerability publicly before we have had a chance to address it.
+- We will work with you to remediate the issue and may invite you to coordinate disclosure. We will not retaliate against security researchers acting in good faith.
+
+Emergency / life-safety
+- For immediate emergencies or threats to life or property, contact your local emergency services (e.g. 999 in the UK, 911 in the USA). These numbers are for emergency services only, not for software vulnerability reporting.
+
+Legal / compliance
+- This project follows applicable laws and will cooperate with lawful requests from law enforcement or other competent authorities as required by law.
+
+Acknowledgements
+- You may choose to be publicly acknowledged for responsibly reporting a vulnerability; please indicate your preference when contacting us.
